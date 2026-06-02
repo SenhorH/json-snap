@@ -1,0 +1,32 @@
+{
+  "name": "json-snap",
+  "version": "0.1.0",
+  "description": "A local-first JSON formatter, minifier, and diff helper.",
+  "type": "module",
+  "license": "MIT",
+  "author": "SenhorH",
+  "private": false,
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc --noEmit && vite build",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "preview": "vite preview --host 127.0.0.1"
+  },
+  "keywords": [
+    "json",
+    "formatter",
+    "diff",
+    "vite",
+    "typescript"
+  ],
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.4.1",
+    "globals": "^17.6.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.60.1",
+    "vite": "^8.0.16",
+    "vitest": "^4.1.8"
+  }
+}
