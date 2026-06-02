@@ -1,0 +1,39 @@
+name: Bug report
+description: Report a JSON Snap bug.
+title: "bug: "
+labels:
+  - bug
+body:
+  - type: input
+    id: browser
+    attributes:
+      label: Browser
+      placeholder: Chrome 126, Safari 18, Firefox 127
+    validations:
+      required: true
+  - type: textarea
+    id: input
+    attributes:
+      label: Example JSON
+      description: Use a reduced sample that still reproduces the issue.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+    validations:
+      required: true
+
